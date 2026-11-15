@@ -1,7 +1,7 @@
 # Monochrome Widget — Privacy Policy
 
-**Effective date:** 11 November 2026
-**Developer:** Necroo69
+**Effective date:** 15 November 2026
+**Developer:** Polymaton Private Limited
 **Contact:** open an issue at <https://github.com/Necroo69/monochrome-widget-privacy/issues>
 
 Monochrome Widget ("the app") puts clock, world clock, date, battery, weather,
